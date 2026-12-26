@@ -11,7 +11,7 @@ app.use(express.static(__dirname));
 // ==================================================
 const TELEGRAM_BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const TELEGRAM_CHAT_ID   = process.env.TELEGRAM_CHAT_ID;
-const WHATSAPP_NUMBER    = process.env.WHATSAPP_NUMBER || '263771234567';
+const WHATSAPP_NUMBER    = process.env.WHATSAPP_NUMBER || '254712345678';
 // ==================================================
 
 if (!TELEGRAM_BOT_TOKEN || !TELEGRAM_CHAT_ID) {
